@@ -269,10 +269,3 @@ Cafe phin giấy Trung Nguyên Legend là cà phê rang xay đóng sẵn trong t
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/ca-phe-phin-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem cà phê phin Trung Nguyên tại Go5</a></div>
-</div>
-</div>

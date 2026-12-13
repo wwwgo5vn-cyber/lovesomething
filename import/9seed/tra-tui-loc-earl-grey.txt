@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Trà túi lọc Earl Grey là trà đen vụn trong túi, thêm hương bergamot, hãm một túi một tách. Hộp ghi nhiệt độ khác nhau, đừng lấy gói 500g pha chế làm túi lọc. -->
 <!-- cover: /images/tra-tui-loc-eark-grey-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/tra-earl-grey/|Bài trà Earl Grey, https://foods.go5.vn/tra-ba-tuoc/|Xem hàng tại Go5 -->
 <!-- faq: Trà túi lọc Earl Grey là gì?|Trà đen đã cho vào túi lọc, thêm hương hoặc tinh dầu bergamot. Một túi cho một tách. Không phải chè xanh móc câu, không phải gói 500g pha trà sữa., Hãm túi lọc bao lâu?|Nếm lúc khoảng 3 phút, rót trước 5 phút nếu túi thơm dầu rất đậm. Túi ra vị nhanh hơn lá rời. Trang Dilmah cho túi 50 túi ghi 95–100°C, khoảng 220 ml. Đoạn giới thiệu trên trang trà bá tước lại ghi 90–95°C. Lấy số trên hộp đang cầm., Hộp 1,5g và hộp 2g có giống nhau không?|Không. Trên trang trà bá tước, Dilmah có hộp 30g là 20 túi x 1,5g và hộp 50g là 25 túi x 2g. Cùng một hãng, túi nặng hơn cho tách đậm hơn nếu hãm cùng lúc và cùng lượng nước., Gói 500g ghi bá tước có phải trà túi lọc không?|Thường không. Nhiều gói 500g và 1kg trên trang đó là trà pha chế, dùng cho trà sữa, trà chanh, trà tắc. Túi lọc là hộp nhỏ, mỗi túi một tách, có ghi số túi và số gram mỗi túi. -->
 
 # Trà túi lọc Earl Grey: mỗi túi một tách, đọc cách hãm trên hộp

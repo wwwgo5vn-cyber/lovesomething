@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Hướng dẫn sử dụng máy đo đường huyết Accu-Chek từng bước: chuẩn bị que thử, lấy máu đầu ngón, đọc kết quả và lưu ý thường gặp để đo chính xác hơn tại nhà. -->
 <!-- cover: /images/huong-dan-su-dung-may-do-duong-huyet-accu-chek-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/kim-lay-mau-accu-chek-guide|Kim lấy máu Accu-Chek Guide, https://health.go5.vn/may-do-duong-huyet-accu-chek/|Máy đo đường huyết Accu-Chek -->
 <!-- faq: Máy đo đường huyết Accu-Chek dùng que thử của hãng khác được không?|Không nên. Mỗi dòng máy Accu-Chek thiết kế khớp với que thử tương ứng. Dùng sai que dễ báo lỗi hoặc sai số lớn., Đo đường huyết Accu-Chek nên lấy máu ở đâu?|Ưu tiên mặt bên đầu ngón tay vì ít đau hơn mặt giữa. Xoay đều các ngón và tránh đầu ngón đang sưng hoặc chai cứng., Kết quả Accu-Chek khác phòng xét nghiệm có sao không?|Máy cá nhân đo máu mao mạch; phòng xét nghiệm thường dùng máu tĩnh mạch. Chênh lệch nhỏ có thể gặp nhưng nếu lệch lớn hãy kiểm tra que hạn dùng và thao tác., Khi nào cần đo lại bằng máy Accu-Chek?|Đo lại khi máy báo lỗi; que ẩm hoặc hết hạn; tay ướt/dính đường; kết quả bất thường so với cảm giác cơ thể; hoặc theo chỉ định của bác sĩ. -->
 
 # Hướng dẫn sử dụng máy đo đường huyết Accu-Chek

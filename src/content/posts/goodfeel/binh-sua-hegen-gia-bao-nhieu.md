@@ -147,11 +147,3 @@ Số đổi theo ngày. Mở tin, đếm ml và đếm núm, rồi mới so. Tra
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/so-sanh-binh-sua-hegen-va-moyuum/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài so sánh Hegen và Moyuum</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/num-ti-binh-sua-hegen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

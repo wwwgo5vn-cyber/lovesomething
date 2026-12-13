@@ -2,7 +2,6 @@
 <!-- date: 2026-10-12 -->
 <!-- excerpt: Hướng dẫn sử dụng máy đo đường huyết CareSens N từng bước: lắp que CareSens N, lấy máu ở đầu ngón tay, chạm giọt máu vào đầu que cho đầy cửa sổ xác nhận và đọc kết quả sau 5 giây. Máy cần 0,5 µL máu, không cần mã que, lưu 1.000 kết quả. Bài viết giải thích cách đọc HI, Lo, xem trung bình và tránh lỗi đo sai. -->
 <!-- cover: /images/huong-dan-su-dung-may-do-duong-huyet-caresens-1.jpg -->
-<!-- xem_them: https://health.go5.vn/may-do-duong-huyet-caresens-n/|Xem máy đo đường huyết CareSens N tại Go5 -->
 <!-- faq: Máy CareSens N có cần cài mã que thử không?|Không. Theo sách hướng dẫn của i-SENS, CareSens N dùng chức năng không cần mã hóa để giảm lỗi liên quan đến mã que. Bạn chỉ cần dùng đúng que thử CareSens N., Máy CareSens N cần bao nhiêu máu?|Tối thiểu 0,5 µL, đủ để làm đầy cửa sổ xác nhận trên que thử. Kết quả hiện sau 5 giây., Máy CareSens N báo HI hoặc Lo là gì?|Máy hiển thị kết quả trong khoảng 1,1 đến 33,3 mmol/L. HI nghĩa là đường huyết cao hơn 33,3 mmol/L, Lo nghĩa là thấp hơn 1,1 mmol/L. Cả hai đều cần đo lại ngay và liên hệ nhân viên y tế hoặc đi cấp cứu nếu có triệu chứng., Máy CareSens N dùng pin gì?|Theo sách hướng dẫn, máy dùng hai pin lithium 3V loại CR2032, đủ cho khoảng 3.000 lần đo., CareSens N có đổi được đơn vị mg/dL sang mmol/L không?|Không. Sách hướng dẫn ghi đơn vị đo được cài cố định và người dùng không đổi được. Máy bán theo đơn vị nào thì hiển thị đơn vị đó. -->
 
 # Hướng dẫn sử dụng máy đo đường huyết CareSens N đúng cách, đọc kết quả chuẩn cho người mới

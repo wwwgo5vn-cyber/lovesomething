@@ -274,11 +274,3 @@ Khi quy trình đã thành nếp, bạn giảm được mùi khó chịu, giảm
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-dung-nuoc-rua-binh-sua-pigeon" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cách dùng nước rửa bình sữa Pigeon</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/nuoc-rua-binh-sua-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Nước rửa bình sữa Pigeon</a></div>
-</div>
-</div>

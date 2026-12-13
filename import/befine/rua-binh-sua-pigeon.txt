@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Rửa bình sữa Pigeon đúng cách giúp loại sữa bám, bảo vệ núm ti và giảm nguy cơ tồn dư bẩn. Bài viết hướng dẫn quy trình từng bước, lỗi thường gặp và cách chọn dung dịch phù hợp. -->
 <!-- cover: /images/rua-binh-sua-pigeon-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/cach-dung-nuoc-rua-binh-sua-pigeon|Cách dùng nước rửa bình sữa Pigeon, https://care.go5.vn/nuoc-rua-binh-sua-pigeon/|Nước rửa bình sữa Pigeon -->
 <!-- faq: Rửa bình sữa Pigeon có cần tháo hết chi tiết không?|Có. Nên tháo bình, núm, vòng siết, nắp và van/lỗ khí (nếu có) để rửa từng phần. Để nguyên khối dễ sót sữa ở khe ren và đáy núm., Có nhất thiết dùng nước rửa bình chuyên dụng khi rửa bình sữa Pigeon không?|Nên dùng dung dịch chuyên dụng cho bình sữa vì công thức dịu hơn, dễ tráng sạch và phù hợp tiếp xúc thực phẩm trẻ nhỏ hơn xà phòng rửa chén thông thường., Rửa bình sữa Pigeon xong có cần tiệt trùng mỗi lần không?|Với trẻ sơ sinh hoặc giai đoạn đầu, tiệt trùng đều đặn thường được khuyến khích. Khi bé lớn hơn, nhiều gia đình duy trì rửa sạch kỹ và tiệt trùng theo lịch linh hoạt hơn, nhưng vẫn tiệt trùng khi bình mới, sau ốm hoặc nghi ngờ nhiễm bẩn., Vì sao bình Pigeon vẫn có mùi sau khi rửa?|Thường do chưa tháo hết chi tiết, chưa chà kỹ khe ren/núm, tráng chưa sạch bọt, hoặc để ẩm đóng kín quá lâu. Hãy rửa lại đúng quy trình và để ráo hoàn toàn trước khi cất. -->
 
 # Rửa bình sữa Pigeon: Quy trình chuẩn và lưu ý quan trọng

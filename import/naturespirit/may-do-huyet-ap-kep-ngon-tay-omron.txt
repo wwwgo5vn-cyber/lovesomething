@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Máy kẹp ngón tay của Omron đang bán là máy đo oxy và mạch, mã P300, không phải máy huyết áp. Huyết áp của hãng đo ở bắp tay hoặc cổ tay. -->
 <!-- cover: /images/may-do-huyet-ap-kep-ngon-tay-omron-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/may-do-huyet-ap-omron-co-giong-noi/|Bài máy có giọng nói, https://health.go5.vn/may-do-huyet-ap-bap-tay-omron/|Xem hàng tại Go5 -->
 <!-- faq: Omron có máy đo huyết áp kẹp ngón tay không?|Trang Omron không đưa một mã huyết áp kẹp ngón. Máy kẹp ngón đang bán là P300 Intelli IT, đo nồng độ oxy trong máu và mạch, không đo huyết áp. Máy huyết áp của hãng là máy bắp tay hoặc máy cổ tay., P300 hiện số như huyết áp được không?|Không. P300 hiện độ bão hòa oxy, viết tắt SpO2, và mạch. SpO2 là một số phần trăm, không phải cặp số trên và số dưới tính bằng mmHg. Màn hình kiểu 120/80 trên một cái kẹp không phải mô tả của P300., Muốn máy Omron gọn thì mua gì?|Máy gọn để đo huyết áp là máy cổ tay, vòng khoảng 13,5–21,5 cm, và phải ngang tim. Máy bắp tay được tài liệu hãng dẫn khuyến nghị cho đo ở nhà. Cả hai đều không phải kẹp ngón., Hai link kèm bài có phải máy kẹp ngón không?|Không. Bài blog nói máy bắp tay có giọng nói HEM-716A, tiếng Anh hoặc Hindi, không phải tiếng Việt. Trang Go5 là bảng máy bắp tay nhiều mã, giá lúc xem từ khoảng 506.000 đến gần 4 triệu đồng, và có tin trộn tên hãng. -->
 
 # Máy đo huyết áp kẹp ngón tay Omron: cái kẹp của hãng không đo huyết áp

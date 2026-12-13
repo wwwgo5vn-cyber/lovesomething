@@ -257,11 +257,3 @@ Khi van được gắn và vệ sinh đúng, bé bú đều hơn, giảm nuốt 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-lap-van-chong-sac-binh-sua-pigeon" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cách lắp van chống sặc bình sữa Pigeon</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/van-chong-sac-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Van chống sặc Pigeon</a></div>
-</div>
-</div>

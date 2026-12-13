@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Máy đo đường huyết Safe-Accu: hướng dẫn dùng từng bước, chọn que thử đúng, lấy máu đầu ngón và lưu ý giúp theo dõi glucose tại nhà ổn định hơn. -->
 <!-- cover: /images/may-do-duong-huyet-safe-accu-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/may-thu-tieu-duong-sinocare|Máy thử tiểu đường Sinocare, https://health.go5.vn/may-do-duong-huyet-sinocare/|Máy đo đường huyết Sinocare -->
 <!-- faq: Máy đo đường huyết Safe-Accu dùng que thử hãng khác được không?|Không nên. Nên dùng que thử tương thích Safe-Accu / Sinocare đúng dòng theo hướng dẫn trên hộp. Dùng sai que dễ báo lỗi hoặc sai số., Safe-Accu thuộc hệ Sinocare thì mua que thế nào cho đúng?|Đọc model in trên máy và trên hộp que; chọn que ghi tương thích Safe-Accu hoặc đúng mã Sinocare đi kèm hướng dẫn. Không dùng que Accu-Chek hay hãng khác dù tên nghe gần., Kết quả Safe-Accu khác xét nghiệm máu tĩnh mạch có sao không?|Máy cá nhân đo máu mao mạch; phòng xét nghiệm thường dùng máu tĩnh mạch. Chênh lệch nhỏ có thể gặp. Nếu lệch lớn hãy kiểm tra que hạn dùng thao tác và hỏi bác sĩ., Khi nào cần đo lại bằng Safe-Accu?|Đo lại khi máy báo lỗi; que ẩm hoặc hết hạn; tay ướt hoặc dính đường; kết quả bất thường so với cảm giác cơ thể; hoặc theo chỉ định của bác sĩ. -->
 
 # Máy đo đường huyết Safe-Accu: Hướng dẫn dùng đúng

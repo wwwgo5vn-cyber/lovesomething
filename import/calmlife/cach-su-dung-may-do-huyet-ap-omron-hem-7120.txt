@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Cách sử dụng máy đo huyết áp Omron HEM-7120 là quấn vòng bít 22–32 cm sát da, ngồi thẳng, bấm START/STOP. Máy nhớ một lần, có ký hiệu nhịp không đều, không tự chẩn đoán bệnh. -->
 <!-- cover: /images/cach-su-dung-may-do-huyet-ap-omron-hem-7120-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/so-sanh-may-do-huyet-ap-omron-7120-va-8712/|Bài so sánh 7120 và 8712, https://health.go5.vn/may-do-huyet-ap-omron-hem-8712/|Xem hàng tại Go5 -->
 <!-- faq: Cách sử dụng máy đo huyết áp Omron HEM-7120 bắt đầu từ đâu?|Lắp 4 pin AA đúng cực, cắm ống hơi, quấn vòng bít sát da cách khuỷu 1–2 cm, ngồi thẳng chân chạm sàn, vòng bít ngang tim, rồi bấm START/STOP. Ngồi yên, không nói., Máy nhớ được bao nhiêu lần?|Sách hướng dẫn ghi chỉ nhớ lần đo gần nhất, gồm huyết áp và mạch. Giữ nút START/STOP hơn 5 giây để xem. Giữ hơn 15 giây là xóa. Lần mới đè lần cũ. Đổi pin không xóa số đã nhớ., Ký hiệu nhịp không đều có phải bệnh không?|Không phải chẩn đoán. Nếu kết quả vẫn hợp lệ, máy hiện số kèm ký hiệu. Nếu lần đo không hợp lệ thì không hiện số. Thấy ký hiệu thì tháo vòng, nghỉ 2–3 phút, đo lại. Lặp lại nhiều lần thì nói với bác sĩ., HEM-7120 khác HEM-8712 khi dùng thế nào?|Cách ngồi và quấn bắp tay cùng kiểu đo bắp tay. HEM-7120 có ký hiệu nhịp không đều. Bảng HEM-8712 trên trang Omron châu Á ghi không có mục này. Đừng tìm ký hiệu đó trên máy 8712. -->
 
 # Cách sử dụng máy đo huyết áp Omron HEM-7120: quấn sát da, ngồi yên, bấm một nút

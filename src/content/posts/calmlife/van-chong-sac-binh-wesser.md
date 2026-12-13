@@ -262,10 +262,3 @@ Van chống sặc bình Wesser là miếng van silicone nhỏ màu cam hoặc tr
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-wesser/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem bình sữa Wesser tại Go5</a></div>
-</div>
-</div>

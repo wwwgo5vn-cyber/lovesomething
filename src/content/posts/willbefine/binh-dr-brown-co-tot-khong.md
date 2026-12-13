@@ -185,11 +185,3 @@ Một quyết định mua tốt không chỉ là chọn sản phẩm nhiều tí
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/binh-sua-dr-brown-co-may-loai/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa Dr. Brown có mấy loại?</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-dr-browns/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Máy đo đường huyết Microlife MGR100: hướng dẫn dùng từng bước, chọn que thử đúng, lấy máu đầu ngón và lưu ý giúp kết quả ổn định hơn khi theo dõi tại nhà. -->
 <!-- cover: /images/may-do-duong-huyet-microlife-mgr100-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/may-thu-tieu-duong-microlife|Máy thử tiểu đường Microlife, https://health.go5.vn/may-do-duong-huyet-microlife/|Máy đo đường huyết Microlife -->
 <!-- faq: Máy đo đường huyết Microlife MGR100 dùng que thử hãng khác được không?|Không nên. Nên dùng que thử đúng dòng Microlife tương thích MGR100 theo hướng dẫn trên hộp máy và hộp que. Dùng sai que dễ báo lỗi hoặc sai số., Pin máy Microlife MGR100 thay như thế nào?|Tắt máy; mở ngăn pin đúng chiều; thay đúng loại pin ghi trên máy hoặc sách hướng dẫn; đóng nắp chắc rồi đo thử lại bằng que mới., Kết quả Microlife MGR100 khác xét nghiệm máu tĩnh mạch có sao không?|Máy cá nhân đo máu mao mạch; phòng xét nghiệm thường dùng máu tĩnh mạch. Chênh lệch nhỏ có thể gặp. Nếu lệch lớn hãy kiểm tra que hạn dùng thao tác và hỏi bác sĩ., Khi nào cần đo lại bằng Microlife MGR100?|Đo lại khi máy báo lỗi; que ẩm hoặc hết hạn; tay ướt hoặc dính đường; kết quả bất thường so với cảm giác cơ thể; hoặc theo chỉ định của bác sĩ. -->
 
 # Máy đo đường huyết Microlife MGR100: Hướng dẫn dùng đúng

@@ -180,11 +180,3 @@ Nếu muốn mua hợp lý, hãy ưu tiên đúng chất liệu, dung tích, c�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-su-dung-binh-sua-wesser-co-rong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn sử dụng bình sữa Wesser cổ rộng</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-wesser-co-rong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

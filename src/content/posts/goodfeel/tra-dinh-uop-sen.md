@@ -242,11 +242,3 @@ Trà đinh ướp sen là sự kết hợp giữa trà đinh Thái Nguyên, lo�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/tra-dinh-thuong-hang/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài trà đinh thượng hạng</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-dinh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

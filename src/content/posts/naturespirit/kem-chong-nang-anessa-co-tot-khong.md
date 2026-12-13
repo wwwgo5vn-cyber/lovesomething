@@ -251,11 +251,3 @@ Kem chống nắng Anessa có tốt không? Với người hoạt động ngoài
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-anessa-cua-nuoc-nao/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài Anessa của nước nào</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-anessa/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

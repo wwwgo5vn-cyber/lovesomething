@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Giá cà phê rang xay Trung Nguyên phụ thuộc loại hạt khối lượng và kênh mua. Bài viết gợi ý cách đọc giá hợp lý chọn gói phù hợp nhu cầu pha tại nhà. -->
 <!-- cover: /images/gia-ca-phe-rang-xay-trung-nguyen-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/ca-phe-rang-xay-trung-nguyen-loai-nao-ngon|Cà phê rang xay Trung Nguyên loại nào ngon, https://foods.go5.vn/ca-phe-rang-xay-trung-nguyen/|Cà phê rang xay Trung Nguyên -->
 <!-- faq: Giá cà phê rang xay Trung Nguyên phụ thuộc yếu tố nào?|Loại sản phẩm (Creative G7 Legend...); khối lượng gói; mức rang xay; kênh mua (chính hãng đại lý online); và chương trình khuyến mãi theo thời điểm., Mua cà phê rang xay Trung Nguyên nên chọn gói bao nhiêu gram?|Gói nhỏ hợp dùng thử hoặc pha ít. Gói lớn thường rẻ hơn theo gram nếu uống đều và bảo quản kín trong 2–4 tuần sau khi mở., Giá rẻ bất thường có nên mua không?|Cần thận trọng. Kiểm tra bao bì tem hạn dùng điểm bán uy tín. Giá quá thấp dễ kèm hàng cận date hoặc nguồn không rõ., Bảo quản thế nào để không lãng phí sau khi mua?|Đóng kín bao hoặc hũ tối; tránh ẩm nóng và ánh nắng; không để cạnh gia vị nồng; dùng muỗng khô; ưu tiên hết trong vài tuần sau mở bao. -->
 
 # Giá cà phê rang xay Trung Nguyên: Cách chọn gói hợp lý

@@ -173,11 +173,3 @@ Cách mua an toàn hơn là chọn kênh bán minh bạch, giữ hóa đơn, ki�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-d-alba-review/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Đọc review kem chống nắng d'Alba</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-d-alba/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

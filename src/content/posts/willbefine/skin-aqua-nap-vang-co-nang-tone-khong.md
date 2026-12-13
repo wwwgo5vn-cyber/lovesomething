@@ -227,11 +227,3 @@ Skin Aqua nắp vàng có nâng tone không? Không hẳn. Skin Aqua nắp vàng
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-sunplay-skin-aqua-tone-up-uv-milk/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài Skin Aqua Tone Up UV Milk</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/skin-aqua-nap-vang/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

@@ -2,7 +2,6 @@
 <!-- date: 2026-10-23 -->
 <!-- excerpt: Matcha có tốt không? Matcha chứa catechin, caffeine và L-theanine, có thể giúp tỉnh táo nhưng không phải thuốc hay trà giảm cân thần tốc. Tìm hiểu lợi ích, tác dụng phụ, cách uống và những ai cần thận trọng. -->
 <!-- cover: /images/matcha-co-tot-khong-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/tac-dung-cua-matcha/|Tìm hiểu tác dụng của matcha, https://foods.go5.vn/tra-matcha/|Xem hàng tại Go5 -->
 <!-- faq: Matcha có tốt không?|Matcha có thể là đồ uống phù hợp khi sử dụng vừa phải. Nó chứa catechin, caffeine và L-theanine, nhưng không phải thuốc chữa bệnh., Uống matcha mỗi ngày được không?|Nhiều người trưởng thành khỏe mạnh có thể uống hằng ngày ở mức vừa phải, đồng thời tính tổng caffeine từ cà phê và trà khác., Matcha có giúp giảm cân không?|Chưa có bằng chứng đủ mạnh để coi matcha là phương pháp giảm cân. Matcha nguyên chất ít đường có thể hữu ích khi thay đồ uống nhiều đường., Uống matcha lúc nào tốt nhất?|Buổi sáng hoặc đầu giờ chiều thường phù hợp hơn, đặc biệt với người dễ mất ngủ. Người nhạy dạ dày có thể uống sau khi ăn., Bà bầu có uống matcha được không?|Cần kiểm soát tổng caffeine và hỏi bác sĩ. ACOG khuyến nghị phụ nữ mang thai giữ lượng caffeine dưới 200 mg mỗi ngày. -->
 
 # Matcha có tốt không? Lợi ích, tác dụng phụ và cách uống đúng

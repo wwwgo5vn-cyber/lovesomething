@@ -214,11 +214,3 @@ Tác hại trà đen chủ yếu xuất hiện khi uống quá nhiều, uống s
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/tac-dung-cua-tra-den/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài tác dụng của trà đen</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-den/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

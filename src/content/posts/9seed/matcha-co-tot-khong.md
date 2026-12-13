@@ -192,11 +192,3 @@ Matcha có tốt không? Có thể tốt khi bạn lựa chọn bột rõ nguồ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/tac-dung-cua-matcha/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Tìm hiểu tác dụng của matcha</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-matcha/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

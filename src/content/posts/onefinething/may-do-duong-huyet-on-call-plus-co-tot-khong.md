@@ -238,11 +238,3 @@ Máy đo đường huyết On Call Plus có tốt không? On Call Plus là máy 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-su-dung-may-on-call-plus/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài cách sử dụng On Call Plus</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-on-call-plus/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

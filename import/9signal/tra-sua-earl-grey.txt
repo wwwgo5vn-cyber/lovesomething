@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Trà sữa Earl Grey là trà đen bergamot pha đậm rồi mới cho sữa. Hộp Dilmah không phải bột trà sữa, và trang bán ghi hãm 2–3 phút trong khi site hãng ghi 3–5 phút. -->
 <!-- cover: /images/tra-sua-earl-grey-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/tra-earl-grey-dilmah/|Bài trà Earl Grey Dilmah, https://foods.go5.vn/tra-dilmah/|Xem hàng tại Go5 -->
 <!-- faq: Trà sữa Earl Grey là gì?|Trà đen có hương bergamot, pha đặc, rồi thêm sữa và đường. Không phải bột trà sữa hòa tan, cũng không phải hộp trà đào Dilmah., Dùng hộp Dilmah bá tước pha trà sữa được không?|Được, nhưng sữa che bớt mùi bergamot. Túi 1,5g hoặc 2g là túi uống tách. Muốn còn mùi sau khi cho sữa thì hãm đậm, ít nước hơn tách trần, rồi mới rót sữa. Gói 500g của hãng khác mới là hàng quán cân cho trà sữa., Hãm bao lâu rồi mới cho sữa?|Site Dilmah cho túi Earl Grey ghi 3–5 phút, nước 95–100°C. Trang trà Dilmah trên Go5 ghi 2–3 phút cho trà túi lọc nói chung. Làm trà sữa thì nếm lúc 3 phút, vớt túi, rồi mới cho sữa. Cho sữa lúc túi còn ngâm thì khó biết trà đã đủ chưa., Sữa đặc và sữa tươi khác nhau thế nào?|Sữa đặc ngọt sẵn, làm tách dịu và béo, hương dầu mờ nhanh. Sữa tươi ít ngọt hơn, bergamot còn rõ hơn nếu trà pha đủ đậm. Cho từng chút, nếm, không đổ cả hộp. -->
 
 # Trà sữa Earl Grey: pha đậm rồi mới cho sữa

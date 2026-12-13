@@ -160,11 +160,3 @@ Bình 150ml trong bài blog là cỡ nhỏ, núm chậm, từ tháng thứ nhấ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/binh-sua-hegen-150ml/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài bình Hegen 150ml</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-hegen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

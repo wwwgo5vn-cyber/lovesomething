@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Chỉ số trên máy đo huyết áp Omron là số trên, số dưới và mạch, nhưng ký hiệu tim, nhịp lệch và bộ nhớ đổi theo mã. HEM-6161 khác HEM-8712. -->
 <!-- cover: /images/chi-so-tren-may-do-huyet-ap-omron-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/may-do-huyet-ap-omron-co-tay/|Bài máy cổ tay HEM-6161, https://health.go5.vn/may-do-huyet-ap-omron-hem-6161/|Xem hàng tại Go5 -->
 <!-- faq: Chỉ số trên máy đo huyết áp Omron gồm những số nào?|Ba số chính là huyết áp tâm thu, số ở trên, huyết áp tâm trương, số ở dưới, và mạch, đơn vị nhịp mỗi phút. Ký hiệu đi kèm thì tùy mã máy, không phải máy Omron nào cũng hiện cùng một bộ., Tim nhấp sau khi đo là bệnh tim à?|Không. Trên HEM-6161, sách nói ký hiệu tim hiện khi tâm thu từ 135 mmHg hoặc tâm trương từ 85 mmHg. Đó là mốc gợi ý lúc đo ở nhà, không phải chẩn đoán. Trang bán Go5 lại viết máy này không có chỉ báo huyết áp cao kiểu nhấp. Làm theo sách trong hộp., Ký hiệu nhịp không đều nghĩa là gì?|Với HEM-6161, ký hiệu hiện khi nhịp lệch hơn 25% hoặc kém 25% so với nhịp trung bình máy bắt được, và lệch từ 2 lần trong lần đo. Đây không phải kết luận rung nhĩ. HEM-8712 không có ký hiệu này., Số 1 trên màn hình là mạch hay là lần nhớ?|Trên HEM-6161, bấm nút nhớ thì số thứ tự hiện khoảng 1 giây, lần mới nhất là số 1, rồi màn hình mới hiện mạch. Máy nhớ tối đa 30 lần. HEM-8712 không đếm số thứ tự, chỉ giữ lần đo gần nhất. -->
 
 # Chỉ số trên máy đo huyết áp Omron: số trên, số dưới, và ký hiệu không giống mọi mã

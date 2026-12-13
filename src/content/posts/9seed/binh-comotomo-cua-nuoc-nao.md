@@ -227,11 +227,3 @@ Bình Comotomo của nước nào? Comotomo là thương hiệu của công ty C
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/binh-comotomo-co-luoc-duoc-khong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài bình Comotomo có luộc được không</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-comotomo/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

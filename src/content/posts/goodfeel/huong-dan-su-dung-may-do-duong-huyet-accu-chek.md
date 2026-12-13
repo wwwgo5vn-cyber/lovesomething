@@ -229,11 +229,3 @@ Giữ thói quen vệ sinh phụ kiện, thay kim mỗi lần và bảo quản q
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kim-lay-mau-accu-chek-guide" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Kim lấy máu Accu-Chek Guide</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-accu-chek/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Máy đo đường huyết Accu-Chek</a></div>
-</div>
-</div>

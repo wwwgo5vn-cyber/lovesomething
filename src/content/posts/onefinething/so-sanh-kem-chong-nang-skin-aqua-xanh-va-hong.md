@@ -159,11 +159,3 @@ Blue, vỏ Moisture và Acne Clear Milk cũng bị gọi xanh, nhưng không ph�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-skin-aqua-tone-up-mau-xanh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài Tone Up màu xanh</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-skin-aqua-xanh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

@@ -2,7 +2,6 @@
 <!-- date: 2026-10-11 -->
 <!-- excerpt: Trà đinh ướp sen là trà đinh Thái Nguyên được ướp hương sen tươi, kết hợp vị chát dịu, hậu ngọt của trà với hương sen thanh tao. Bài viết giải thích cách ướp trong bông sen và ướp gạo sen, cách nhận biết trà ướp sen thật, cách pha và bảo quản. -->
 <!-- cover: /images/tra-dinh-uop-sen-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/tra-dinh-thuong-hang/|Bài trà đinh thượng hạng, https://foods.go5.vn/tra-dinh/|Xem hàng tại Go5 -->
 <!-- faq: Trà đinh ướp sen là gì?|Trà đinh ướp sen là trà đinh, loại trà xanh chỉ làm từ một đọt non của búp chè, được ướp với hoa sen tươi để lá trà ngấm hương sen. Trà giữ vị chát dịu, hậu ngọt của trà đinh và có thêm hương sen thanh nhẹ., Trà ướp sen có mấy cách ướp?|Có hai cách truyền thống: ướp trà trong bông sen (cho trà vào giữa bông sen rồi buộc lại qua đêm) và ướp bằng gạo sen (tách phần nhị sen trộn với trà, ủ rồi sấy, lặp lại nhiều lần). Ngoài ra trên thị trường có trà tẩm hương sen bằng hương liệu., Làm sao nhận biết trà ướp sen thật?|Trà ướp sen thật có mùi sen dịu, tự nhiên, càng pha càng dậy hương và giữ được qua vài nước. Trà tẩm hương liệu thường thơm gắt ngay khi mở gói nhưng nhanh nhạt và có thể để lại hậu vị hắc., Pha trà đinh ướp sen bằng nước bao nhiêu độ?|Nên dùng nước khoảng 80 đến 85 độ C. Nước quá sôi làm cháy búp trà non và bay mất hương sen., Trà đinh ướp sen có caffeine không?|Có. Trà làm từ lá chè nên có caffeine tự nhiên. Người khó ngủ nên uống buổi sáng hoặc đầu giờ chiều. -->
 
 # Trà đinh ướp sen: tinh hoa trà Việt, cách nhận biết và pha chuẩn vị

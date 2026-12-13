@@ -158,11 +158,3 @@ Khi đã quen vị bạn có thể cân nhắc hộp nhiều gói hơn để t�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/ca-phe-sua-g7-3in1-trung-nguyen-50-goi" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cà phê sữa G7 3in1 Trung Nguyên 50 gói</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/ca-phe-g7-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cà phê G7 Trung Nguyên</a></div>
-</div>
-</div>

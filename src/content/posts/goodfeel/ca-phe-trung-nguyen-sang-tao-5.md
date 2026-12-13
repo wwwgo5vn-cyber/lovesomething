@@ -250,10 +250,3 @@ Cà phê Trung Nguyên Sáng Tạo 5 là cà phê rang xay pha phin, bịch 340g
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/ca-phe-sang-tao-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem cà phê Sáng Tạo Trung Nguyên tại Go5</a></div>
-</div>
-</div>

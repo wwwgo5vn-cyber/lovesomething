@@ -271,10 +271,3 @@ Hướng dẫn sử dụng máy đo đường huyết CareSens N gồm các bư�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-caresens-n/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem máy đo đường huyết CareSens N tại Go5</a></div>
-</div>
-</div>

@@ -239,10 +239,3 @@ Cách lắp van chống sặc bình sữa Pigeon rất đơn giản khi bạn hi
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/van-chong-sac-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem van chống sặc Pigeon tại Go5</a></div>
-</div>
-</div>

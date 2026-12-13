@@ -183,11 +183,3 @@ Hãy kiểm tra mã bình, chất liệu, dung tích và núm đi kèm trước 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-su-dung-binh-sua-wesser-co-hep/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn sử dụng bình sữa Wesser cổ hẹp</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-wesser-co-hep/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Cà phê G7 3in1 hộp 21 gói: cách dùng tiện lợi, đối tượng phù hợp, mẹo pha ngon và lưu ý chọn hàng để uống ổn định mỗi ngày. -->
 <!-- cover: /images/ca-phe-g7-3in1-hop-21-goi-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/ca-phe-sua-g7-3in1-trung-nguyen-50-goi|Cà phê sữa G7 3in1 Trung Nguyên 50 gói, https://foods.go5.vn/ca-phe-g7-trung-nguyen/|Cà phê G7 Trung Nguyên -->
 <!-- faq: Cà phê G7 3in1 hộp 21 gói phù hợp ai?|Người cần pha nhanh tại văn phòng nhà trọ hoặc đi công tác. Hộp 21 gói gọn dễ kiểm soát lượng uống trong khoảng 1–3 tuần tùy tần suất., Một gói G7 3in1 pha với bao nhiêu nước?|Thường dùng nước nóng khoảng 60–80ml tùy khẩu vị. Ít nước sẽ đậm ngọt hơn; thêm nước hoặc đá nếu muốn dịu và mát hơn., Hộp 21 gói và hộp 50 gói khác nhau chỗ nào?|Cùng dòng 3in1 nhưng số gói khác nhau. Hộp 21 hợp dùng thử hoặc uống vừa phải; hộp lớn thường tối ưu chi phí hơn nếu uống đều và còn hạn dài., Bảo quản G7 3in1 thế nào sau khi mở hộp?|Giữ hộp/túi kín nơi khô thoáng; tránh ẩm nóng; không để cạnh mùi nồng; dùng hết trước hạn in trên bao. Gói đã xé nên pha ngay không để qua đêm. -->
 
 # Cà phê G7 3in1 hộp 21 gói: Dùng sao cho tiện và ngon

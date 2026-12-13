@@ -186,11 +186,3 @@ Nếu bình tiếp tục có mùi sau khi làm đúng các bước, cần kiểm
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-su-dung-nuoc-rua-binh-sua-wesser/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn sử dụng nước rửa bình sữa Wesser</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/nuoc-rua-binh-wesser/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

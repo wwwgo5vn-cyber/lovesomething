@@ -170,11 +170,3 @@ Cách giảm rủi ro tốt nhất là mua tại nguồn phân phối xác minh 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-la-roche-posay-co-may-loai/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Tìm hiểu các loại kem chống nắng La Roche-Posay</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-la-roche-posay/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

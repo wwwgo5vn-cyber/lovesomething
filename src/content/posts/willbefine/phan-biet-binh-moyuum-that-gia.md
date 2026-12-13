@@ -225,11 +225,3 @@ Phân biệt bình Moyuum thật giả cần hai bước bổ sung cho nhau. Bư
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/binh-sua-moyuum-co-may-loai/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài bình sữa Moyuum có mấy loại</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-moyuum-thuy-tinh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem bình Moyuum thủy tinh tại Go5</a></div>
-</div>
-</div>

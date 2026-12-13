@@ -238,10 +238,3 @@ Hướng dẫn sử dụng máy đo huyết áp Beurer gói gọn trong vài bư
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-beurer/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem máy đo huyết áp Beurer tại Go5</a></div>
-</div>
-</div>

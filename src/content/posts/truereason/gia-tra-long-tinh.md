@@ -197,11 +197,3 @@ Kiểm tra hạn dùng và tình trạng trà thường xuyên. Khi xuất hiệ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-pha-tra-long-tinh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn cách pha trà Long Tỉnh</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-long-tinh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

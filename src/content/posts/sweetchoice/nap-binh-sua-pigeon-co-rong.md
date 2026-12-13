@@ -221,10 +221,3 @@ Nắp bình sữa Pigeon cổ rộng gồm vòng vặn (cổ bình) và nắp đ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/nap-binh-sua-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem nắp bình sữa Pigeon tại Go5</a></div>
-</div>
-</div>

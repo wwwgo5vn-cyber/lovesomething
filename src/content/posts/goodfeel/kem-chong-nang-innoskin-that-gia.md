@@ -180,11 +180,3 @@ Phân biệt kem chống nắng Innoskin thật giả cần bắt đầu từ n�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-innoskin-co-tot-khong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Kem chống nắng Innoskin có tốt không?</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-innoskin/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

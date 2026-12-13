@@ -2,7 +2,6 @@
 <!-- date: 2026-10-12 -->
 <!-- excerpt: Cafe phin giấy Trung Nguyên Legend là cà phê rang xay đóng sẵn trong túi lọc có quai treo, hộp 10 gói, mỗi gói 10g, có 3 vị Vietnamese Blend, Americano và Fusion Blend. Bài viết so sánh 3 vị, hướng dẫn pha đúng với 20ml nước ủ và 100 đến 130ml nước 92 đến 95°C, cách pha cà phê sữa, cà phê đá và bảo quản. -->
 <!-- cover: /images/cafe-phin-giay-trung-nguyen-1.jpg -->
-<!-- xem_them: https://foods.go5.vn/ca-phe-phin-trung-nguyen/|Xem cà phê phin Trung Nguyên tại Go5 -->
 <!-- faq: Cafe phin giấy Trung Nguyên có mấy vị?|Trang Trung Nguyên Legend giới thiệu 3 vị: Vietnamese Blend, Americano và Fusion Blend. Mỗi hộp 10 gói, mỗi gói 10g., Pha cafe phin giấy Trung Nguyên bao nhiêu nước?|Theo hướng dẫn trên bao bì, rót khoảng 20ml nước nóng 92 đến 95°C để ủ cà phê, sau đó châm từ từ thêm khoảng 100 đến 130ml nước nóng theo vòng tròn., Cafe phin giấy Trung Nguyên có phải cà phê hòa tan không?|Không. Đây là cà phê rang xay đóng trong túi lọc giấy. Nước nóng chảy qua lớp bột và nhỏ xuống ly giống pha phin hay pour over, không phải bột tan hết trong nước., Có pha cafe phin giấy với sữa đặc được không?|Được. Cho sữa đặc vào ly trước, treo túi lọc lên rồi pha như bình thường, sau đó khuấy đều. Muốn đậm hơn có thể bớt lượng nước ở lượt châm sau., Cafe phin giấy Trung Nguyên để được bao lâu?|Thông tin sản phẩm ghi hạn sử dụng 1 năm kể từ ngày sản xuất. Gói đã xé nên pha ngay, các gói còn lại để nơi khô mát, tránh nắng và ẩm. -->
 
 # Cafe phin giấy Trung Nguyên Legend: 3 vị khác nhau thế nào và cách pha chuẩn ngon tại nhà

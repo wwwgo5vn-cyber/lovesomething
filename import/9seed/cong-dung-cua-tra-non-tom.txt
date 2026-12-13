@@ -2,7 +2,6 @@
 <!-- date: 2026-10-23 -->
 <!-- excerpt: Công dụng của trà nõn tôm là gì? Tìm hiểu 7 lợi ích đáng chú ý của trà xanh nõn tôm, cách pha và uống hợp lý, những ai nên hạn chế và lưu ý khi chọn trà ngon. -->
 <!-- cover: /images/cong-dung-cua-tra-non-tom-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/tra-non-tom-gia-bao-nhieu/|Xem giá trà nõn tôm, https://foods.go5.vn/tra-non-tom/|Xem hàng tại Go5 -->
 <!-- faq: Công dụng của trà nõn tôm là gì?|Trà nõn tôm cung cấp polyphenol, trong đó có catechin, và caffeine tự nhiên. Trà có thể giúp tỉnh táo và là thức uống ít năng lượng khi không thêm đường. Một số lợi ích tim mạch đang được nghiên cứu nhưng không nên coi trà là thuốc., Uống trà nõn tôm mỗi ngày có tốt không?|Người trưởng thành khỏe mạnh có thể uống lượng vừa phải nếu không bị mất ngủ hay khó chịu do caffeine. Hãy điều chỉnh theo độ đậm của trà và lượng caffeine từ cà phê hoặc đồ uống khác., Trà nõn tôm có giúp giảm cân không?|Trà không đường có thể thay đồ uống nhiều đường, nhưng chưa có bằng chứng chắc chắn rằng riêng việc uống trà nõn tôm sẽ làm giảm cân đáng kể., Nên uống trà nõn tôm vào lúc nào?|Có thể uống buổi sáng hoặc đầu giờ chiều. Người nhạy cảm với caffeine nên tránh uống gần giờ ngủ; người có nguy cơ thiếu sắt nên uống cách bữa ăn, nhất là bữa giàu sắt thực vật., Ai nên hạn chế uống trà nõn tôm?|Người bị mất ngủ, nhạy cảm caffeine, thiếu sắt, phụ nữ mang thai hoặc cho con bú và người dùng một số thuốc nên cân nhắc lượng uống và hỏi nhân viên y tế khi cần. -->
 
 # Công dụng của trà nõn tôm: 7 lợi ích và cách uống tốt cho sức khỏe

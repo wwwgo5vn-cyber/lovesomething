@@ -230,11 +230,3 @@ Kem chống nắng Bioré có tốt không? Với đa số người dùng, câu 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/so-sanh-kem-chong-nang-biore-va-skin-aqua/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài so sánh Bioré và Skin Aqua</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-biore-skin-aqua/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

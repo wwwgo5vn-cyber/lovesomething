@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Cà phê hạt mộc Trung Nguyên là hạt đã rang, chưa xay, không trộn đường hay sữa. Success 1, 2, 3, 8 và túi espresso là các món khác nhau. -->
 <!-- cover: /images/ca-phe-hat-moc-trung-nguyen-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/ca-phe-hat-trung-nguyen-success-1/|Bài cà phê hạt Success 1, https://foods.go5.vn/cafe-hat-trung-nguyen/|Xem hàng tại Go5 -->
 <!-- faq: Cà phê hạt mộc Trung Nguyên là gì?|Hạt cà phê đã rang, còn nguyên hạt, không trộn đường, sữa hay hương liệu. Chữ mộc trên kệ không chỉ một túi. Success 1, 2, 3, 8 đều được nhiều nơi gọi là hạt mộc, nhưng vị khác nhau.| Success 1 khác các số còn lại thế nào?|Trang hãng ghi Success 1 đậm đắng mạnh, gu truyền thống. Success 2 thể chất mạnh nhưng vị cân bằng, hậu ngọt. Success 3 thơm nhẹ, êm hơi đắng. Success 8 là Arabica Cầu Đất, hương hoa trái cây, chua thanh.| Bài gắn kèm nói về túi nào?|Bài cà phê hạt Success 1 chỉ nói số 1. Không lấy bài đó làm mô tả cho Success 8 hay cho túi espresso 500g.| Trang Go5 có bán trực tiếp không?|Không. Trang tổng hợp link Shopee, Lazada và Tiki. Hoa hồng nếu có không làm tăng giá. Giá lúc xem là giá người bán ghi, có thể đổi. -->
 
 # Cà phê hạt mộc Trung Nguyên: nhiều túi khác nhau, không phải một loại

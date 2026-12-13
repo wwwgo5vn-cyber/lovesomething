@@ -228,11 +228,3 @@ Hướng dẫn sử dụng máy đo đường huyết Safe Accu gồm ba phần:
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/may-do-duong-huyet-safe-accu-co-tot-khong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài Safe Accu có tốt không</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-sinocare/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

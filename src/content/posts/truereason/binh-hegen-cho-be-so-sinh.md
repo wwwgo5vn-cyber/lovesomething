@@ -164,11 +164,3 @@ Bình Hegen cho bé sơ sinh là chuyện núm trước, dung tích sau. Số 0 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/binh-sua-hegen-cua-nuoc-nao/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài Hegen của nước nào</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-hegen-240ml/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

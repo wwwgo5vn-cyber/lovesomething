@@ -201,11 +201,3 @@ Nên mua lượng nhỏ để thử trước, nhất là khi chưa biết mình 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/tra-non-tom-gia-bao-nhieu/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem giá trà nõn tôm</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-non-tom/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

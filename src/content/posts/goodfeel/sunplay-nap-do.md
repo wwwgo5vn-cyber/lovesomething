@@ -235,10 +235,3 @@ Sunplay nắp đỏ là **Sunplay Super Block**, sữa chống nắng cực mạ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-sunplay-do/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem kem chống nắng Sunplay đỏ tại Go5</a></div>
-</div>
-</div>

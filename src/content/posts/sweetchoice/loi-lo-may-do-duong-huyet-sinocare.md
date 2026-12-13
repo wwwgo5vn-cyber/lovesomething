@@ -249,11 +249,3 @@ Lỗi LO máy đo đường huyết Sinocare thực chất không phải lỗi m
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-dung-may-do-duong-huyet-sinocare/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài cách dùng máy Sinocare</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-sinocare-safe-accu/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

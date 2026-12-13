@@ -249,10 +249,3 @@ Omron HEM-7120 và HEM-8712 giống nhau ở hầu hết điểm cơ bản: máy
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-bap-tay-omron/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem máy đo huyết áp bắp tay Omron tại Go5</a></div>
-</div>
-</div>

@@ -223,11 +223,3 @@ Bảo quản que khô kín thay kim mỗi lần và giữ máy tránh nhiệt �
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/may-thu-tieu-duong-microlife" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Máy thử tiểu đường Microlife</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-microlife/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Máy đo đường huyết Microlife</a></div>
-</div>
-</div>

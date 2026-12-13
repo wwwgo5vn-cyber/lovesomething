@@ -233,11 +233,3 @@ Bình sữa Wesser có tốt không? Với nhiều gia đình, câu trả lời 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/binh-sua-wesser-co-may-loai/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài bình sữa Wesser có mấy loại</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-wesser/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

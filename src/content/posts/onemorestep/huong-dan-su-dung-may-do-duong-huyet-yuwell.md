@@ -253,11 +253,3 @@ Hướng dẫn sử dụng máy đo đường huyết Yuwell gồm nhiều phầ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-su-dung-may-do-duong-huyet-yuwell/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài cách sử dụng máy Yuwell</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-yuwell/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

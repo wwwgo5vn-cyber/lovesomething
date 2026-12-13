@@ -158,11 +158,3 @@ Nếu đang khám phá cả dòng Creative hãy thử Sáng Tạo 5 song song m�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/ca-phe-trung-nguyen-sang-tao-1" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cà phê Trung Nguyên Sáng Tạo 1</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/ca-phe-sang-tao-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cà phê Sáng Tạo Trung Nguyên</a></div>
-</div>
-</div>

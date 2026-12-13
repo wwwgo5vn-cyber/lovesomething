@@ -154,11 +154,3 @@ SPF50+ PA++++ không thấp hơn nhiều kem mặt, nhưng không đổi câu tr
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-body-sunplay-skin-aqua/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài kem body Skin Aqua</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-body-skin-aqua/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

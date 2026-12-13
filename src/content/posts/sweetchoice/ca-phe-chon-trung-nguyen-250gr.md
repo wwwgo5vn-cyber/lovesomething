@@ -147,11 +147,3 @@ Khi cần tham khảo mức giá thị trường hoặc chọn biến thể khá
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/gia-ca-phe-chon-trung-nguyen" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Giá cà phê chồn Trung Nguyên</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/ca-phe-chon-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Cà phê chồn Trung Nguyên</a></div>
-</div>
-</div>

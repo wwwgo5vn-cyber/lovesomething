@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Máy đo đường huyết Omron HGM-111: hướng dẫn dùng từng bước, chọn que thử đúng, lấy máu đầu ngón và lưu ý giúp theo dõi glucose tại nhà ổn định hơn. -->
 <!-- cover: /images/may-do-duong-huyet-omron-hgm-111-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/may-do-duong-huyet-omron-hgm-112|Máy đo đường huyết Omron HGM-112, https://health.go5.vn/may-do-duong-huyet-omron/|Máy đo đường huyết Omron -->
 <!-- faq: Máy đo đường huyết Omron HGM-111 dùng que thử hãng khác được không?|Không nên. Nên dùng que thử Omron tương thích đúng dòng máy theo hướng dẫn trên hộp. Dùng sai que dễ báo lỗi hoặc sai số., Omron HGM-111 và HGM-112 khác nhau điểm nào người dùng cần biết?|Cùng hệ Omron theo dõi đường huyết tại nhà nhưng mã máy và phụ kiện/que thử có thể khác. Luôn khớp đúng model trên máy với que và kim đi kèm hướng dẫn., Kết quả Omron HGM-111 khác xét nghiệm máu tĩnh mạch có sao không?|Máy cá nhân đo máu mao mạch; phòng xét nghiệm thường dùng máu tĩnh mạch. Chênh lệch nhỏ có thể gặp. Nếu lệch lớn hãy kiểm tra que hạn dùng thao tác và hỏi bác sĩ., Khi nào cần đo lại bằng Omron HGM-111?|Đo lại khi máy báo lỗi; que ẩm hoặc hết hạn; tay ướt hoặc dính đường; kết quả bất thường so với cảm giác cơ thể; hoặc theo chỉ định của bác sĩ. -->
 
 # Máy đo đường huyết Omron HGM-111: Hướng dẫn dùng đúng

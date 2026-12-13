@@ -193,11 +193,3 @@ Máy đo huyết áp Yuwell có giọng nói phù hợp để cân nhắc cho ng
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/may-do-huyet-ap-yuwell-co-tot-khong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Máy đo huyết áp Yuwell có tốt không?</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-yuwell/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

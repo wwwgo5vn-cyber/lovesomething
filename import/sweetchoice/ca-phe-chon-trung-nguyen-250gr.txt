@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Cà phê chồn Trung Nguyên 250gr: cách chọn hộp phù hợp, pha thưởng thức và lưu ý bảo quản để giữ hương khi dùng làm quà hoặc uống tại nhà. -->
 <!-- cover: /images/ca-phe-chon-trung-nguyen-250gr-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/gia-ca-phe-chon-trung-nguyen|Giá cà phê chồn Trung Nguyên, https://foods.go5.vn/ca-phe-chon-trung-nguyen/|Cà phê chồn Trung Nguyên -->
 <!-- faq: Cà phê chồn Trung Nguyên 250gr phù hợp dùng thế nào?|Hộp 250gr hợp uống chậm thưởng thức hoặc làm quà. Khối lượng vừa phải dễ bảo quản hơn bao lớn nếu bạn không pha mỗi ngày., Cà phê chồn khác cà phê rang xay thường ở điểm nào?|Thường được định vị phân khúc cao hơn về trải nghiệm và dịp sử dụng. Hương vị tùy lô và cách pha; nên đọc mô tả trên bao và mua ở kênh uy tín., Pha cà phê chồn 250gr bằng phin được không?|Được nếu dạng bột/phin phù hợp. Dùng lượng vừa nước nóng sạch; không nén quá mạnh. Có thể pha nhẹ tay hơn cà phê đậm hàng ngày để cảm nhận tầng hương., Bảo quản hộp 250gr ra sao sau khi mở?|Đóng kín bao hoặc chuyển hũ tối; tránh ẩm nóng nắng; dùng muỗng khô; ưu tiên hết trong thời gian hợp lý để giữ hương. -->
 
 # Cà phê chồn Trung Nguyên 250gr: Cách chọn và thưởng thức

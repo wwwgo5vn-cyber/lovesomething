@@ -214,16 +214,3 @@ Lựa chọn tốt nhất là bình giúp bé bú hiệu quả, ít sặc, ít �
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/phan-biet-binh-pigeon-that-gia" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Phân biệt bình Pigeon thật giả</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa Pigeon</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-pigeon-co-hep/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa Pigeon cổ hẹp</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-pigeon-co-rong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa Pigeon cổ rộng</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-pigeon-ppsu/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa Pigeon PPSU</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-pigeon-so-sinh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa Pigeon sơ sinh</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-thuy-tinh-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bình sữa thủy tinh Pigeon</a></div>
-</div>
-</div>

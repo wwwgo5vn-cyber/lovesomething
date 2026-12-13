@@ -53,7 +53,6 @@ export function getSite(id = getSiteId()): SiteConfig {
       bioHtml: [
         `Email: <a href="mailto:${brand.email}">${brand.email}</a>`,
         `Hotline: <a href="tel:${brand.phone}">${brand.phoneDisplay}</a>`,
-        `Website: <a href="${brand.parentUrl}" target="_blank" rel="noopener noreferrer">${brand.parentUrl.replace(/^https?:\/\//, '')}</a>`,
         `Địa chỉ: ${brand.address}`,
       ].join('<br>'),
     },

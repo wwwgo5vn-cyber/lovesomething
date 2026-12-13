@@ -2,7 +2,6 @@
 <!-- date: 2026-09-21 -->
 <!-- excerpt: Cà phê Trung Nguyên Sáng Tạo 5: đặc điểm vị, cách pha phin, đối tượng phù hợp và lưu ý chọn gói để thưởng thức ổn định tại nhà. -->
 <!-- cover: /images/ca-phe-trung-nguyen-sang-tao-5-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/ca-phe-trung-nguyen-sang-tao-1|Cà phê Trung Nguyên Sáng Tạo 1, https://foods.go5.vn/ca-phe-sang-tao-trung-nguyen/|Cà phê Sáng Tạo Trung Nguyên -->
 <!-- faq: Cà phê Trung Nguyên Sáng Tạo 5 khác Sáng Tạo 1 ở điểm nào?|Mỗi số trong dòng Sáng Tạo hướng tới sắc thái vị và đối tượng khác nhau. Sáng Tạo 5 thường được chọn khi muốn ly đậm đà kiểu Việt quen thuộc; nên thử từng dòng để khớp khẩu vị hơn là chỉ nhìn số., Sáng Tạo 5 pha phin thế nào cho ngon?|Dùng phin sạch nước nóng; lượng bột vừa phải theo khẩu vị; chế nước từ từ; chờ nhỏ giọt đều. Tránh nhấn quá mạnh làm đặc gắt hoặc đổ nước ồ ạt làm mỏng vị., Ai nên chọn cà phê Trung Nguyên Sáng Tạo 5?|Người thích cà phê phin đậm uống đen hoặc pha sữa đặc; hợp buổi sáng và làm việc cần độ tỉnh táo dễ chịu., Bảo quản Sáng Tạo 5 ra sao sau khi mở?|Đóng kín bao hoặc cho vào hũ tối; tránh ẩm nóng nắng; dùng muỗng khô; ưu tiên hết trong vài tuần để giữ hương. -->
 
 # Cà phê Trung Nguyên Sáng Tạo 5: Cách chọn và pha

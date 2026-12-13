@@ -75,6 +75,7 @@ git pull origin main
 git add src\content\posts\intimatefriend assets\intimatefriend
 git commit -m "Update intimatefriend"
 git push origin main
+(cmd xong vo web deploy)
 
 cd /d D:\go5\source-ve-tinh
 git pull gitlab main

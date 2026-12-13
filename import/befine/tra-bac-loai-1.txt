@@ -2,7 +2,6 @@
 <!-- date: 2026-10-03 -->
 <!-- excerpt: Trà bắc loại 1 là chè xanh uống hằng ngày, cánh to và đậm hơn móc câu. Chữ loại 1 trên túi không có một chuẩn chung, nước phải xanh chứ không đỏ. -->
 <!-- cover: /images/tra-bac-loai-1-1.jpg -->
-<!-- xem_them: https://blog.go5.vn/tra-bac-moc-cau/|Bài trà bắc móc câu, https://foods.go5.vn/tra-bac/|Xem hàng tại Go5 -->
 <!-- faq: Trà bắc loại 1 là trà xanh hay trà đen?|Là chè xanh Thái Nguyên khi túi đúng hàng. Nước xanh hoặc vàng xanh, hương cốm, chát rồi ngọt. Trang trà bắc có đoạn gọi trà bắc là trà đen nước đỏ. Đoạn đó không khớp các gói chè xanh đang bày., Loại 1 khác móc câu chỗ nào?|Móc câu là cánh non, cong, hái rất non. Loại 1 trong miệng người bán thường là chè bắc uống hằng ngày, hái già hơn, cánh to hơn, vị đậm hơn. Một cơ sở ở Đại Từ ghi dòng truyền thống của họ là 1 tôm 2 đến 3 lá. Cơ sở khác không in cùng chuẩn., Chữ loại 1 có phải hàng cùng một hạng không?|Không. Trên cùng trang trà bắc, chữ loại 1 gắn vào gói 500g, gói 1kg, và cả dòng nõn tôm. Số 3 là tên khác, thường là hàng vụn pha bình lớn. Nhìn cánh, đừng nhìn mỗi chữ loại 1., Pha trà bắc loại 1 bằng nước sôi già được không?|Không nên. Chè xanh non gặp nước đang sôi sục thì vàng đậm và đắng. Một cơ sở ghi 80–85°C cho đúng gói truyền thống của họ. Gói không in số thì đun sôi rồi để bớt sục, nếm nước đầu, đừng lấy cách pha trà đen 95–100°C trên trang giới thiệu. -->
 
 # Trà bắc loại 1: chè xanh uống hằng ngày, chữ trên túi không cùng một chuẩn
