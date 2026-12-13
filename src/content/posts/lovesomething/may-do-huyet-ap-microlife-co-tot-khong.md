@@ -203,11 +203,3 @@ Máy đo huyết áp Microlife có tốt không? **Có thể xem là lựa chọ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/huong-dan-su-dung-may-do-huyet-ap-microlife/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn sử dụng máy đo huyết áp Microlife</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-microlife/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

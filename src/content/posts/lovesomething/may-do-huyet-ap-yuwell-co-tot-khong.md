@@ -239,10 +239,3 @@ Máy đo huyết áp Yuwell có tốt không? Với nhiều gia đình, câu tr�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-yuwell/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem máy đo huyết áp Yuwell tại Go5</a></div>
-</div>
-</div>

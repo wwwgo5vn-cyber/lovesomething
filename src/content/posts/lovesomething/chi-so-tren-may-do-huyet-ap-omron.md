@@ -155,11 +155,3 @@ HEM-8712 không báo nhịp không đều và chỉ nhớ một lần. JPN600 c�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/may-do-huyet-ap-omron-co-tay/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài máy cổ tay HEM-6161</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-omron-hem-6161/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

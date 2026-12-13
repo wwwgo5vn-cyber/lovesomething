@@ -247,10 +247,3 @@ Kem chống nắng Skin Aqua hồng tím chính là **Sunplay Skin Aqua Tone Up 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-skin-aqua-tim/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem kem chống nắng Skin Aqua tím tại Go5</a></div>
-</div>
-</div>
