@@ -190,11 +190,3 @@ Bình sữa Moyuum có hai dòng chính. Dòng PPSU nhẹ, bền, đời mới l
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/phan-biet-binh-sua-moyuum-that-gia/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài phân biệt Moyuum thật giả</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-moyuum/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

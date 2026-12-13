@@ -250,11 +250,3 @@ Khi phụ kiện khớp tốt, trải nghiệm bú bình trở nên nhất quán
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/nap-binh-sua-pigeon-co-rong" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Nắp bình sữa Pigeon cổ rộng</a></div>
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/nap-binh-sua-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Nắp bình sữa Pigeon</a></div>
-</div>
-</div>

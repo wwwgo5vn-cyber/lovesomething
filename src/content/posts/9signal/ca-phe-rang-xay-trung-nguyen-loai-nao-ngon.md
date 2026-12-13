@@ -262,10 +262,3 @@ Cà phê rang xay Trung Nguyên loại nào ngon phụ thuộc vào gu của b�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/ca-phe-rang-xay-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem cà phê rang xay Trung Nguyên tại Go5</a></div>
-</div>
-</div>

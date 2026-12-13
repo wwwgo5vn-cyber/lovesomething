@@ -151,11 +151,3 @@ Trà sữa Earl Grey là trà bá tước pha đậm, vớt túi, rồi mới ch
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/tra-earl-grey-dilmah/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài trà Earl Grey Dilmah</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-dilmah/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

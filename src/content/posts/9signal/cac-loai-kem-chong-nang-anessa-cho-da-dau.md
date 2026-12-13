@@ -178,11 +178,3 @@ Các loại kem chống nắng Anessa cho da dầu khác nhau chủ yếu ở đ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/review-kem-chong-nang-anessa-cho-da-dau-mun/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Đọc review Anessa cho da dầu mụn</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-anessa-da-dau/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

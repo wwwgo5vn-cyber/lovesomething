@@ -251,10 +251,3 @@ Cách cho trẻ sơ sinh bú bình Pigeon đúng bắt đầu từ việc chọn
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/binh-sua-pigeon-so-sinh/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem bình sữa Pigeon sơ sinh tại Go5</a></div>
-</div>
-</div>
