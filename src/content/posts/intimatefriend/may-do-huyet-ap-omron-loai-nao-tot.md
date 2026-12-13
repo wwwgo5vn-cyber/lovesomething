@@ -252,10 +252,3 @@ Máy đo huyết áp Omron loại nào tốt phụ thuộc vào người dùng. 
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-omron/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem máy đo huyết áp Omron tại Go5</a></div>
-</div>
-</div>

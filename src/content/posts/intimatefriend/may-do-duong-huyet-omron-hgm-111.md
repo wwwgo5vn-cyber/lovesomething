@@ -225,11 +225,3 @@ Bảo quản que khô kín thay kim mỗi lần và giữ máy tránh nhiệt �
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/may-do-duong-huyet-omron-hgm-112" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Máy đo đường huyết Omron HGM-112</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-omron/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Máy đo đường huyết Omron</a></div>
-</div>
-</div>

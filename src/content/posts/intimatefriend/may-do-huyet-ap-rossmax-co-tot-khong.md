@@ -206,11 +206,3 @@ Nếu mua cho gia đình, nên ưu tiên máy bắp tay, vòng bít vừa tay, m
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/huong-dan-su-dung-may-do-huyet-ap-rossmax/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn sử dụng máy đo huyết áp Rossmax</a></div>
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-huyet-ap-rossmax/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

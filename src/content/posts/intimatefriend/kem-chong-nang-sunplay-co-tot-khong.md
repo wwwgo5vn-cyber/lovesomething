@@ -267,10 +267,3 @@ Kem chống nắng Sunplay có tốt không? Sunplay là thương hiệu của R
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-sunplay/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem kem chống nắng Sunplay tại Go5</a></div>
-</div>
-</div>
