@@ -233,10 +233,3 @@ Cách sử dụng nước rửa bình sữa Pigeon đúng gồm năm bước đ�
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://care.go5.vn/nuoc-rua-binh-sua-pigeon/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem nước rửa bình sữa Pigeon tại Go5</a></div>
-</div>
-</div>

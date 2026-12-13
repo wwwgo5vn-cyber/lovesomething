@@ -275,11 +275,3 @@ Trà lài pha chế là nền tảng cho rất nhiều món đồ uống đượ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cac-loai-tra-lai/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài các loại trà lài</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-lai/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

@@ -151,11 +151,3 @@ Cà phê hạt mộc Trung Nguyên là hạt rang, chưa xay, không trộn đư
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/ca-phe-hat-trung-nguyen-success-1/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Bài cà phê hạt Success 1</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/cafe-hat-trung-nguyen/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

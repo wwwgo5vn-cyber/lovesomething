@@ -193,11 +193,3 @@ Trà móng rồng được nhiều nhà làm trà gắn với vùng núi cao Tâ
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/cach-pha-tra-mong-rong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Hướng dẫn cách pha trà móng rồng</a></div>
-<div class="xem-them-box__item">• <a href="https://foods.go5.vn/tra-mong-rong/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem hàng tại Go5</a></div>
-</div>
-</div>

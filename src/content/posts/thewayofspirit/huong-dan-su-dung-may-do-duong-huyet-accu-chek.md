@@ -239,10 +239,3 @@ Hướng dẫn sử dụng máy đo đường huyết Accu-Chek gói gọn trong
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://health.go5.vn/may-do-duong-huyet-accu-chek/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Xem máy đo đường huyết Accu-Chek tại Go5</a></div>
-</div>
-</div>

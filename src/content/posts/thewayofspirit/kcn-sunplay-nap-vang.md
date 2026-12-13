@@ -163,11 +163,3 @@ Khi muốn so sánh dòng Super Block hoặc các tuýp Sunplay khác hãy xem t
   ]
 }
 </script>
-
-<div class="xem-them-box">
-<p class="xem-them-box__title">🛒 Xem hàng tại Go5</p>
-<div class="xem-them-box__links">
-<div class="xem-them-box__item">• <a href="https://blog.go5.vn/kem-chong-nang-sunplay-super-block" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Kem chống nắng Sunplay Super Block</a></div>
-<div class="xem-them-box__item">• <a href="https://beauty.go5.vn/kem-chong-nang-sunplay/" target="_blank" rel="noopener noreferrer" class="xem-them-box__link">Kem chống nắng Sunplay</a></div>
-</div>
-</div>
