@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Trà sữa Earl Grey là trà đen có hương bergamot, pha đặc, rồi mới thêm sữa. Bergamot là quả cam đắng, vỏ cho mùi chanh và hoa cam. Người bán gọi trà này là trà bá tước. Khi chưa có sữa, nước nâu hổ phách, thơm dầu vỏ, vị trà còn rõ. Có sữa thì tách dịu, màu nhạt hơn, mùi dầu dễ bị che.
 
 Đây là cách uống, không phải một hộp bột mang tên trà sữa. Hộp Dilmah Earl Grey là trà túi lọc. Sữa, đường, đá do người pha cho vào sau. Không có sẵn trong túi.

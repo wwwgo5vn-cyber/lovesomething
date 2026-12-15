@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Nắp bình sữa Pigeon cổ hẹp** là phụ kiện nhỏ nhưng đóng vai trò then chốt trong việc giữ vệ sinh núm ti, hạn chế đổ sữa khi di chuyển và đảm bảo khớp nối ổn định giữa núm – vòng siết – thân bình. Nhiều phụ huynh thường chú ý chọn bình và núm, nhưng quên rằng nắp và vòng siết nếu sai size, mòn ren hoặc lắp lệch sẽ gây chảy sữa, bú kém kín và tăng nguy cơ nhiễm bẩn.
 
 ![Nắp bình sữa Pigeon cổ hẹp là phụ kiện quan trọng của hệ bình cổ hẹp](/images/nap-binh-sua-pigeon-co-hep-1.jpg)
