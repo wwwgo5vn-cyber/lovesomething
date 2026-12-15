@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Rửa bình sữa Pigeon** đúng cách không chỉ là “cho sạch nhìn thấy”, mà là loại bỏ lớp sữa bám trong khe ren, đáy núm và lỗ khí – những vị trí dễ hình thành biofilm nếu vệ sinh sơ sài. Bình và núm SoftTouch của Pigeon có thiết kế hỗ trợ bú tốt, nhưng cũng đòi hỏi thao tác tháo – rửa – tráng – sấy đúng trình tự để giữ độ đàn hồi của núm và tuổi thọ phụ kiện.
 
 ![Rửa bình sữa Pigeon đúng cách giúp bình sạch và an toàn hơn](/images/rua-binh-sua-pigeon-1.jpg)

@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Hướng dẫn sử dụng máy đo đường huyết Accu-Chek** giúp bạn đo đúng quy trình, giảm sai số do thao tác và đọc kết quả ổn định hơn khi theo dõi tại nhà. Accu-Chek là dòng máy phổ biến ở Việt Nam; nếu nắm rõ chuẩn bị que thử, lấy máu đầu ngón và vệ sinh máy, việc đo mỗi ngày sẽ nhanh, sạch và đáng tin cậy hơn.
 
 ![Hướng dẫn sử dụng máy đo đường huyết Accu-Chek tổng quan bộ máy và que thử](/images/huong-dan-su-dung-may-do-duong-huyet-accu-chek-1.jpg)

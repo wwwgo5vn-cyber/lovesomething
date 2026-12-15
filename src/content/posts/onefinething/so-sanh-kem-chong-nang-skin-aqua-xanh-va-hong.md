@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 So sánh kem chống nắng Skin Aqua xanh và hồng chỉ đứng khi hai tuýp cùng dòng Tone Up. Xanh trong cặp này là tinh chất Mint Green. Hồng là tinh chất Rose, trang bán còn gọi Happiness Aura. Cả hai là kem chống nắng có màu, thoa mặt, màu nằm trên da lúc chưa rửa. Không phải kem trị đỏ, không phải kem trị nám.
 
 Chữ xanh trong tiếng Việt còn chỉ ít nhất ba thứ khác. Blue là xanh dương, cũng Tone Up, nhưng việc của nó là kéo huyết sắc cho da trông nhạt, không phải kéo đỏ như mint. Vỏ xanh dòng Moisture là kem chống nắng không lớp chỉnh màu. Acne Clear Milk là kem cho da mụn. Bài blog kèm theo đã tách Blue với mint. Trang hàng kèm theo lại đang nói hướng Moisture. Đọc chữ trên tuýp trước khi so giá.

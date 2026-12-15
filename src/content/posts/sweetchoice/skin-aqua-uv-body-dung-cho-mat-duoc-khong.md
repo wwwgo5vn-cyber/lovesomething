@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Skin Aqua UV Body dùng cho mặt được không thì với lotion đang bán trên trang Rohto Việt Nam, câu trả lời là không nên. Cooling Lotion và Whitening Lotion đều ghi dùng hàng ngày cho toàn thân. Không có câu cho mặt. Body Tone Up Lavender cũng ghi cho toàn thân. Chỉ số SPF50+ PA++++ không biến chai body thành kem mặt.
 
 Câu “toàn thân” là việc chai được viết để làm. Bôi lên má vì chai lớn, rẻ hơn tính theo gram, là dùng ngoài câu đó. Da mặt mỏng hơn, gần mắt và miệng. Bản body này còn menthol trên bảng thành phần đang đăng.

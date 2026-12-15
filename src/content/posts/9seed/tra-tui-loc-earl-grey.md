@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Trà túi lọc Earl Grey là trà đen đã cho vào túi giấy hoặc túi lưới, thêm hương bergamot. Bergamot là quả cam đắng, tên khoa học Citrus bergamia, trồng nhiều ở Calabria, miền nam Ý. Vỏ quả cho mùi vừa chanh vừa hoa cam. Người bán ở Việt Nam gọi là trà bá tước hoặc hồng trà bá tước. Nước pha nâu hổ phách hoặc nâu đỏ, thơm dầu vỏ, vị trà đen còn rõ.
 
 Túi lọc khác lá rời ở chỗ lá đã bẻ nhỏ hoặc để vụn, gói sẵn một lần uống. Bạn không cần thìa, không cần cân. Nhúng một túi, đợi, vớt ra. Vì lá vụn, vị ra nhanh hơn lá nguyên. Để túi nằm trong tách cả buổi sáng thì tách đắng, mùi dầu có thể nặng như xà phòng.

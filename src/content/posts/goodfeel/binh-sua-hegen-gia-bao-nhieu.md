@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Bình sữa Hegen giá bao nhiêu là câu không trả bằng một con số. Hegen là bình PPSU, khóa ấn để đóng và xoay để mở, thương hiệu gắn với Singapore. Hộp lẻ thường là một thân bình và một núm. Hộp đủ nắp trữ, máy hút, hoặc bản kỷ niệm là món khác, nên giá khác.
 
 Lúc mở trang bình sữa Hegen, các tin không đứng một hàng. Có tin ghi bình 150ml, núm size S, khoảng 575.000 đồng. Có cụm tin “60/150/240/330ml full box” từ khoảng 220.000 đến 440.000 đồng. Có tin 240ml kèm nắp, bản rắn kỷ niệm 2025, khoảng 1.590.000 đồng. Có tin 240ml ghi khoảng 1.984.000 đồng, chưa giảm. Bốn mức này cùng nằm trên một bảng. Lấy một mức rồi bảo “Hegen giá bấy nhiêu” là đọc thiếu trang.

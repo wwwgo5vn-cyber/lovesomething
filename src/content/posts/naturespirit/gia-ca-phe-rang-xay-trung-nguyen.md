@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Giá cà phê rang xay Trung Nguyên** không phải một con số cố định: cùng thương hiệu nhưng khác dòng sản phẩm khối lượng và kênh bán sẽ cho mức giá khác nhau. Người mua tại nhà cần biết mình trả tiền cho hương vị nào độ rang thế nào và hạn dùng còn bao lâu — thay vì chỉ so “rẻ nhất trên feed”.
 
 ![Giá cà phê rang xay Trung Nguyên các gói sản phẩm phổ biến](/images/gia-ca-phe-rang-xay-trung-nguyen-1.jpg)

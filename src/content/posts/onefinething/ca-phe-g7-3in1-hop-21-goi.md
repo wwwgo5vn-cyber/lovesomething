@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Cà phê G7 3in1 hộp 21 gói** là lựa chọn phổ biến khi cần ly cà phê sữa hòa tan nhanh: xé gói đổ nước nóng khuấy đều là uống được. Hộp 21 gói vừa đủ dùng thử hoặc duy trì nhịp 1–2 ly/ngày trong thời gian ngắn mà không phải mua thùng lớn.
 
 ![Cà phê G7 3in1 hộp 21 gói tổng quan sản phẩm](/images/ca-phe-g7-3in1-hop-21-goi-1.jpg)

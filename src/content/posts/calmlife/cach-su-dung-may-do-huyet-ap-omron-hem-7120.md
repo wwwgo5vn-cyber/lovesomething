@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Cách sử dụng máy đo huyết áp Omron HEM-7120 nằm trong sách đi kèm máy. Máy đo bắp tay, tự bơm vòng bít, hiện huyết áp và mạch. Sách bản HEM-7120-IN ghi phương pháp dao động, bơm bằng bơm điện có IntelliSense, xả hơi tự động. Bạn không đặt sẵn một số áp lực cho lần đo thường.
 
 Máy không chẩn đoán bệnh và không dùng để tự đổi thuốc. Sách ghi rõ tự kết luận từ số đo rồi tự chữa là nguy hiểm. Số của bạn thì hỏi bác sĩ. Bài này chỉ nói cách bấm đúng sách, để đỡ đo lệch vì quấn lỏng hoặc nói chuyện lúc đang bơm.

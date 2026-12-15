@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Phân biệt kem chống nắng Skin Aqua thật giả không có một mẹo cho mọi tuýp. Thông báo trên rohto.com.vn ngày 1/6/2023 chỉ nói một nhóm: Skin Aqua Tone Up UV Essence màu lavender và mint green, sản xuất tại Nhật, bị làm giả rồi bán trên Facebook, TikTok Shop và các trang thương mại điện tử. Hàng đó nguồn không rõ. Hãng không đưa trong thông báo này một bảng cho rose, blue, sữa 50g, hay tuýp Moisture.
 
 Dòng Tone Up đang bán chính hãng tại Việt Nam, cũng theo thông báo đó, do Công ty Rohto-Mentholatum Việt Nam sản xuất và phân phối. Muốn hỏi đúng tuýp đang cầm, hãng ghi hotline Sunplay Việt Nam 028-3822-9322.

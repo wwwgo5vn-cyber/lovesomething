@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Máy đo huyết áp kẹp ngón tay Omron là cụm nhiều người gõ khi thấy một cái kẹp nhỏ gắn chữ Omron. Trang sản phẩm Omron không mô tả một máy huyết áp kẹp ngón. Cái kẹp ngón tay hãng đang bán là máy đo oxy đầu ngón, mã P300 Intelli IT. Nó đo độ bão hòa oxy trong máu, viết tắt SpO2, và đo mạch. Nó không đo huyết áp tâm thu và tâm trương.
 
 Huyết áp của Omron đo bằng vòng bít. Vòng ở bắp tay, hoặc vòng ở cổ tay. Hai chỗ đó mới ra cặp số trên và số dưới, đơn vị mmHg. Kẹp ngón ra một số phần trăm và một số mạch. Trông cùng một kiểu “kẹp y tế”, việc làm thì khác.

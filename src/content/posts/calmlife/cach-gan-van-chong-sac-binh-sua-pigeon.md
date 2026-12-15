@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Hiểu đúng **cách gắn van chống sặc bình sữa Pigeon** giúp phụ huynh tận dụng thiết kế điều hòa khí của bình, thay vì chỉ “vặn chặt là xong”. Van (air valve / bottom valve tùy model) có nhiệm vụ cân bằng áp suất khi bé bú: không khí đi vào đúng hướng, sữa chảy theo lực bú, giảm tình trạng núm xẹp, nuốt khí và đổ sữa quanh miệng bình.
 
 ![Cách gắn van chống sặc bình sữa Pigeon đúng chiều](/images/cach-gan-van-chong-sac-binh-sua-pigeon-1.jpg)

@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Trà bắc loại 1 là cách người bán gọi chè xanh miền Bắc dùng mỗi ngày, thường là chè Thái Nguyên. Cánh khô to và chắc hơn móc câu, vị đậm, nước xanh hoặc vàng xanh, ngụm đầu chát, ngụm sau ngọt ở cổ. Ngọt này không phải đường.
 
 Chữ “loại 1” không phải hạng nhà nước in trên mọi gói. Cùng một trang trà bắc, có túi ghi loại 1 500g, có túi 1kg chỉ ghi loại 1, có cả nõn tôm ghi loại 1. Nõn tôm là hàng non và đắt hơn. Gắn cùng hai chữ không biến chúng thành một cánh.

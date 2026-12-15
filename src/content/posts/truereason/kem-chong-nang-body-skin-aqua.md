@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Kem chống nắng body Skin Aqua** giúp phủ UV cho vùng da hở lớn — cổ vai cánh tay cẳng chân — vốn dễ quên hơn mặt. Nhiều người chỉ thoa kem mặt rồi để body cháy nắng lệch màu; thói quen thoa đủ và thoa lại mới giữ được hiệu quả thực tế.
 
 ![Kem chống nắng body Skin Aqua tổng quan sản phẩm](/images/kem-chong-nang-body-skin-aqua-1.jpg)

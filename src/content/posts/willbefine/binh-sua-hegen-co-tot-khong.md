@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Bình sữa Hegen có tốt không thì câu ngắn là: bình tốt trong việc nó được làm để làm, và không tốt nếu mua theo lời quá rộng. Thân PPSU, khóa ấn một tay, miệng rộng, núm đổi được. Một thân có thể bú, trữ, hoặc gắn máy hút khi nhà mua đủ nắp cùng hệ. Đó là chỗ đáng tiền.
 
 Chỗ không đáng tin là tiêu đề gộp “sơ sinh đến 9 tháng”, “đủ size”, “chống sặc, chống đầy hơi”. Hegen không có một núm cho mọi tuổi. Bình 150ml trên trang hãng kèm núm chậm, từ tháng thứ nhất, không phải núm rất chậm từ lúc mới sinh. Và trên cùng trang hàng lúc xem, giá chạy từ 220.000 đồng đến gần 2 triệu. Một cái tên không thể vừa rẻ như bình thường vừa đắt như bản giới hạn.

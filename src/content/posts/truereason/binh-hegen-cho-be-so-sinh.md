@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Bình Hegen cho bé sơ sinh không phải cứ thấy chữ Hegen là dùng được ngay. Hãng chia núm theo số in trên núm, không chia theo dung tích bình. Bé mới sinh, trang trợ giúp của Hegen ghi núm số 0, gọi là extra slow, dùng từ lúc chào đời. Bình 240ml trên hegen.com lại kèm núm số 2, ghi từ tháng thứ ba.
 
 Thân bình và núm là hai món. Thân 240ml chứa được nhiều sữa hơn, nhưng núm trong hộp đó chảy nhanh hơn núm sơ sinh. Muốn dùng thân lớn cho bé mới đẻ thì phải tháo núm đi kèm, lắp núm số 0 mua riêng. Không lắp thì đừng cho bé sơ sinh bú núm đó.

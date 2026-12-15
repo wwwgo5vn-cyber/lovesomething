@@ -83,4 +83,20 @@ git add src\content\posts\goodfeel assets\goodfeel
 git commit -m "Update goodfeel"
 git push gitlab main
 
+cd /d D:\go5\source-ve-tinh
+npx wrangler login
+npm run build -- 9seed
+npx wrangler deploy dist/9seed --name throbbing-rain-33be --compatibility-date 2026-12-08 --no-autoconfig --keep-vars
 
+cd /d D:\go5\source-ve-tinh
+npx wrangler login
+npm run build -- truereason
+npx wrangler pages deploy dist/truereason --project-name=truereason --branch=main --commit-dirty=true
+
+cd /d D:\go5\source-ve-tinh
+npm run build -- befine
+npx netlify deploy --prod --dir=dist/befine --site=ba0d5725-462e-43fd-8daf-dd2f01e588c4
+
+cd /d D:\go5\source-ve-tinh
+npm run build -- willbefine
+npx netlify deploy --prod --no-build --dir=dist/willbefine --site=83cb4d39-f685-4c8e-9d84-7bcacece8c97

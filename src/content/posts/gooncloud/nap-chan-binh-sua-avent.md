@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Nắp chặn bình sữa Avent là miếng đĩa tròn Philips gọi là sealing disc. Bạn tháo núm ti ra, đặt đĩa vào vòng ren, vặn lên miệng bình. Bình bú thành bình đựng. Khi cho bú, tháo đĩa, lắp lại núm cùng hãng. Sữa không phải đổ sang hộp khác nếu đĩa đúng bình đó.
 
 Nắp chụp, cái vòm úp bên ngoài núm, không làm việc này. Nắp chụp che bụi khi bình đã lắp núm. Lật ngược bình có núm và chỉ có nắp chụp thì sữa vẫn theo lỗ núm chảy ra. Nhiều tin bán ghi chung “nắp”. Ảnh phải thấy một đĩa đặc, không thấy một cái chụp trong suốt úp núm.

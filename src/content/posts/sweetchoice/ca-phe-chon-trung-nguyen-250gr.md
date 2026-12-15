@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Cà phê chồn Trung Nguyên 250gr** thuộc nhóm sản phẩm được nhiều người chọn khi muốn một hộp khối lượng vừa — đủ để thưởng thức chậm hoặc làm quà mà không phải mua bao lớn. Để trải nghiệm đáng giá số tiền bỏ ra bạn cần chọn đúng hàng nguồn rõ pha đúng và bảo quản kín sau khi mở.
 
 ![Cà phê chồn Trung Nguyên 250gr tổng quan hộp sản phẩm](/images/ca-phe-chon-trung-nguyen-250gr-1.jpg)

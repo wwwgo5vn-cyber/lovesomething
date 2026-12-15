@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Máy đo đường huyết Microlife MGR100** là thiết bị theo dõi glucose tại nhà được nhiều người lựa chọn nhờ thao tác gọn và màn hình dễ đọc. Để số đo phản ánh đúng hơn tình trạng thực tế, bạn cần dùng đúng que thử, lấy đủ mẫu máu và ghi chép đều theo khung giờ bác sĩ gợi ý.
 
 ![Máy đo đường huyết Microlife MGR100 tổng quan máy que thử và kim lấy máu](/images/may-do-duong-huyet-microlife-mgr100-1.jpg)

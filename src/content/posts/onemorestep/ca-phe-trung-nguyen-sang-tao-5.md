@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Cà phê Trung Nguyên Sáng Tạo 5** thuộc dòng Creative quen thuộc trên thị trường Việt: hướng tới ly phin đậm đà dễ uống hàng ngày. Nếu bạn đang phân vân giữa các số Sáng Tạo (1 2 3…), bài này tập trung giúp hiểu vị trí của số 5 cách pha và cách chọn gói để khỏi mua nhầm.
 
 ![Cà phê Trung Nguyên Sáng Tạo 5 tổng quan sản phẩm](/images/ca-phe-trung-nguyen-sang-tao-5-1.jpg)
