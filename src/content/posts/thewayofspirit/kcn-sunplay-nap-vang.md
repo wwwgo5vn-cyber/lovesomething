@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **KCN Sunplay nắp vàng** là cách nhiều người Việt gọi tuýp kem chống nắng Sunplay có nắp màu vàng — thường gắn với nhu cầu ra ngoài nắng nhiều hơn là chỉ ngồi trong nhà. Để lớp chống nắng thực sự có tác dụng bạn cần nhận đúng tuýp thoa đủ lượng và thoa lại khi ở nắng lâu.
 
 ![KCN Sunplay nắp vàng tổng quan tuýp kem chống nắng](/images/kcn-sunplay-nap-vang-1.jpg)

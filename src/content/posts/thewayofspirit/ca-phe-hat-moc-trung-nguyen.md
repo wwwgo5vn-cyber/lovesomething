@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Cà phê hạt mộc Trung Nguyên là hạt cà phê đã rang, vẫn để nguyên hạt, không trộn đường, không trộn sữa, không hương trái cây. Muốn uống thì phải xay. Nó không phải gói G7 hòa tan, không phải cà phê sữa gói, cũng không phải cà phê chồn.
 
 Chữ mộc không phải tên của một túi duy nhất. Trên kệ, Success 1, Success 2, Success 3, Success 8 và túi espresso Buôn Ma Thuột đều có lúc được gọi là hạt mộc. Bốn số Success không cùng một vị. Bài gắn kèm chỉ nói riêng Success 1. Trang hàng gắn kèm gom cả kệ. Đọc đúng dòng trước khi mua.
