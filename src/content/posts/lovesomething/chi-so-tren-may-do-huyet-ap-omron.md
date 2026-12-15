@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Chỉ số trên máy đo huyết áp Omron thường là ba số. Số trên là huyết áp tâm thu. Số dưới là huyết áp tâm trương. Số còn lại là mạch, tính bằng nhịp mỗi phút. Đơn vị huyết áp trên các máy này là mmHg. Ba số đó mới là kết quả đo. Các hình nhỏ cạnh số là ký hiệu, và ký hiệu không giống nhau giữa máy cổ tay với máy bắp tay.
 
 Bài này lấy sách máy cổ tay HEM-6161 làm ví dụ cụ thể, vì đó là mã trong bài blog và trang hàng đi kèm. Máy bắp tay HEM-8712 được nhắc để thấy cùng chữ Omron mà màn hình không đọc một kiểu. Đừng lấy ký hiệu của mã này kể sang mã kia. Máy không chẩn đoán bệnh và không phải lý do để tự đổi thuốc.

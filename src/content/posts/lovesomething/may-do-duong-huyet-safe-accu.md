@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Máy đo đường huyết Safe-Accu** (dòng Sinocare) hỗ trợ theo dõi glucose tại nhà với thao tác gọn và chi phí que thử thường dễ tiếp cận. Để số đo ổn định hơn, bạn cần dùng đúng que tương thích, lấy đủ mẫu máu đầu ngón và ghi chép theo khung giờ bác sĩ gợi ý.
 
 ![Máy đo đường huyết Safe-Accu tổng quan máy que thử và kim lấy máu](/images/may-do-duong-huyet-safe-accu-1.jpg)
