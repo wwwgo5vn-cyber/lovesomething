@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 **Máy đo đường huyết Omron HGM-111** hỗ trợ theo dõi glucose tại nhà với thao tác gọn và số hiển thị rõ. Để lần đo đáng tin hơn, bạn cần dùng đúng que thử Omron tương thích, lấy đủ mẫu máu đầu ngón và ghi chép theo khung giờ bác sĩ gợi ý.
 
 ![Máy đo đường huyết Omron HGM-111 tổng quan máy que thử và kim lấy máu](/images/may-do-duong-huyet-omron-hgm-111-1.jpg)

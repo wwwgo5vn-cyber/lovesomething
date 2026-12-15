@@ -8,6 +8,7 @@ draft: false
 ---
 
 
+
 Máy đo huyết áp Omron HEM-8712 có tốt không tùy việc bạn cần máy làm gì. Đây là máy đo bắp tay tự động, bấm một nút, vòng bít kèm theo cho chu vi 22–32 cm. Sách hướng dẫn nói máy đo huyết áp và mạch cho người có vòng tay đúng cỡ, dùng trong nhà. Máy không chẩn đoán bệnh và không phải lý do để tự tăng hay giảm thuốc.
 
 Nếu bạn chỉ cần ngồi đo, xem hai số và mạch, rồi chép ra sổ, thì mẫu này làm được việc đó. Nếu bạn cần lưu cả tháng, xem trung bình, báo nhịp không đều, hoặc gửi số sang điện thoại, thì HEM-8712 không phải máy đó. Bảng Omron châu Á ghi rõ máy không có những mục ấy.
